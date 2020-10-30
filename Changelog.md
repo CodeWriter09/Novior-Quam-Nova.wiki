@@ -1,6 +1,9 @@
 # **Changelog**
 <br></br>
 
+[Beta Release V. 2.6.4]
+- Änderung der Kontaktdaten
+
 [Beta Release V. 2.6.3]
 - Suchvorschläge ein-/ausschaltbar
 
