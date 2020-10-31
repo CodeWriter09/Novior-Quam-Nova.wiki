@@ -1,6 +1,10 @@
 # **Changelog**
 <br></br>
 
+
+[Beta Release V. 2.6.6]
+- Behebung von Bug bei den Suchvorschlägen
+
 [Beta Release V. 2.6.5]
 - Optimierungen im Code
 
@@ -15,3 +19,4 @@
 
 [Beta Release V. 2.6.1]
 - Voll überarbeitete Beta Version
+
