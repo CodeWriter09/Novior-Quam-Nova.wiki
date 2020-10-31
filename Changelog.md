@@ -1,6 +1,9 @@
 # **Changelog**
 <br></br>
 
+[Beta Release V. 2.6.5]
+- Optimierungen im Code
+
 [Beta Release V. 2.6.4]
 - Änderung der Kontaktdaten
 
