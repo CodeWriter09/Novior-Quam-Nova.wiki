@@ -2,6 +2,9 @@
 <br></br>
 
 
+[Beta Release V. 2.6.7]
+- Ein Logo wurde hinzugefügt
+
 [Beta Release V. 2.6.6]
 - Behebung von Bug bei den Suchvorschlägen
 
