@@ -2,6 +2,12 @@
 <br></br>
 
 
+[Beta Release V. 2.6.9]
+- Suchvorschläge Ein/Aus verbessert
+
+[Beta Release V. 2.6.8]
+- Behebung einiger Vokabelfehler und Codeotimierungen
+
 [Beta Release V. 2.6.7]
 - Ein Logo wurde hinzugefügt
 
