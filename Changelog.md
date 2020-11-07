@@ -1,7 +1,7 @@
 # **Changelog**
 <br></br>
 
-
+### Beta V. 2.6.
 [Beta Release V. 2.6.9]
 - Suchvorschläge Ein/Aus verbessert
 
