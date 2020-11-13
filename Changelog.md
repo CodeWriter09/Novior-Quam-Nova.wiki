@@ -1,6 +1,10 @@
 # **Changelog**
 <br></br>
 
+### Beta V. 2.7.
+[Beta Release V. 2.7.1]
+- komplettes Update
+
 ### Beta V. 2.6.
 [Beta Release V. 2.6.9]
 - Suchvorschläge Ein/Aus verbessert
