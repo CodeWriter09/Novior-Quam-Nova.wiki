@@ -2,6 +2,9 @@
 <br></br>
 
 ### Beta V. 2.7.
+[Beta Release V. 2.7.2]
+- Behebung kleinerer Fehler
+
 [Beta Release V. 2.7.1]
 - komplettes Update
 
