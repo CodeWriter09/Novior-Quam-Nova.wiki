@@ -1,1 +1,1 @@
-Please report Issues to CodeWriter09@gmail.com
+Please report Issues to: CodeWriter09@gmail.com
