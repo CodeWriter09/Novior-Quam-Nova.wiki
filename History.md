@@ -1,0 +1,19 @@
+# History of this Project
+
+## 2020
+### November
+- weitere Versionen folgen
+- mit Version 2.7.1-beta wird eine überarbeitete Version veröffentlicht
+- die Seite erhält ein Logo
+- weitere verbesserte Versionen werden veröffentlicht
+
+### Oktober
+- Release der ersten öffentlichen Version v2.6.1-beta
+- Entwicklung eines Systems zum Speichern und Abrufen von Vokabeln
+- weitere Tests
+
+###  September
+- erste Tests, um eine Website zu erstellen
+- Entwicklung des Konzepts, ein Vokabelnachschlagewerk in HTML zu programmieren
+
+## Projektstart
