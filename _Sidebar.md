@@ -1,1 +1,1 @@
-Please add Issues to the Issues page of this project.
+Please report Issues to CodeWriter09@gmail.com
