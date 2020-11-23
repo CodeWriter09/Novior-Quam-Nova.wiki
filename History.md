@@ -3,7 +3,7 @@
 ## 2020
 ### November
 - weitere Versionen folgen
-- mit Version 2.7.1-beta wird eine überarbeitete Version veröffentlicht
+- mit Version v2.7.1-beta wird eine überarbeitete Version veröffentlicht
 - die Seite erhält ein Logo
 - weitere verbesserte Versionen werden veröffentlicht
 
