@@ -2,6 +2,7 @@
 
 ## 2020
 ### November
+- mit Version v2.8.1-beta wird die Suchfunktion überarbeitet
 - weitere Versionen folgen
 - mit Version v2.7.1-beta wird eine überarbeitete Version veröffentlicht
 - die Seite erhält ein Logo
