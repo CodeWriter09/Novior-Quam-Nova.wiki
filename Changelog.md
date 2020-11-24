@@ -1,6 +1,10 @@
 # **Changelog**
 <br></br>
 
+### Beta V. 2.8.
+[Beta Release V. 2.8.1]
+- die Suchzeile wird nach dem Suchvorgang automatisch geleert
+
 ### Beta V. 2.7.
 [Beta Release V. 2.7.3]
 - Ein Fehlerscreen wurde hinzugefügt
