@@ -1,6 +1,13 @@
 # History of this Project
+## 2021
+### Januar
+- einige Tests für neue Features
+
 
 ## 2020
+### Dezember
+- weitere Tests für zusätzliche Funktionen im Hintergrund
+
 ### November
 - mit Version v2.8.1-beta wird die Suchfunktion überarbeitet
 - weitere Versionen folgen
