@@ -1,6 +1,24 @@
 # **Changelog**
 <br></br>
 
+## Releases
+
+### Release v3.0.
+[Beta Release v3.0.1]
+- kleinere Bugfixes
+
+[Beta Release v3.0.0]
+- Automatisches abrufen von Vokabeln von eiem Webserver wurde hinzugefügt
+
+## Beta - Phase
+
+### Beta v2.9.
+[Beta Release v2.9.1]
+- Optimierungen
+
+[Beta Release v2.9.0]
+- ein neues Menü für Impressum und Einstellungen wurde hinzugefügt
+
 ### Beta v2.8.
 [Beta Release v2.8.1]
 - die Suchzeile wird nach dem Suchvorgang automatisch geleert
