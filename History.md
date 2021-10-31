@@ -6,7 +6,8 @@
 
 ### Oktober
 - Release v3.0.0-release als erster regulärer Release
-- Ende der Beta Phase an Halloween
+- Ende der Beta - Phase an Halloween
+- Wiedereröffnung des GitHubs zum Projekt
 - Entwicklung Version v3.0.0-release
 
 ### September
@@ -33,6 +34,7 @@
 
 ### März
 - Projektstillstand
+- GitHub geht in geschlossenen Zustand über
 
 ### Februar
 - Arbeiten im Hintergrund
