@@ -2,11 +2,11 @@
 <br></br>
 
 ### Beta v2.8.
-[Beta Release V. 2.8.1]
+[Beta Release v2.8.1]
 - die Suchzeile wird nach dem Suchvorgang automatisch geleert
 
 ### Beta v2.7.
-[Beta Release V. 2.7.3]
+[Beta Release v2.7.3]
 - Ein Fehlerscreen wurde hinzugefügt
 
 [Beta Release v2.7.2]
