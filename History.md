@@ -1,5 +1,39 @@
 # History of this Project
 ## 2021
+
+### November
+- coming up
+
+### Oktober
+- Release v3.0.0-release als erster regulärer Release
+- Ende der Beta Phase an Halloween
+- Entwicklung Version v3.0.0-release
+
+### September
+- Entwicklung Serverkommunikation
+
+### August
+- Webserver geht in Betrieb
+
+### Juli
+- Entwicklung Webserver
+
+### Juni
+- Tests zur Optimisation
+
+### Mai
+- Versuche bezüglich eines Webservers
+- Wiederaufbahme der Arbeit
+
+### April
+- Projektstillstand
+
+### März
+- Projektstillstand
+
+### Februar
+- Arbeiten im Hintergrund
+
 ### Januar
 - einige Tests für neue Features
 
