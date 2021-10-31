@@ -7,6 +7,8 @@ Welcome to the Project Wiki!
 <br></br>
 <br></br>
 
-Hier sind bis jetzt nur der <a href="https://github.com/CodeWriter09/Novior-Quam-Nova/wiki/Changelog">Changelog</a> und die <a href="https://github.com/CodeWriter09/Novior-Quam-Nova/wiki/History">History</a> zu finden.
+Untill now you can only find the <a href="https://github.com/CodeWriter09/Novior-Quam-Nova/wiki/Changelog">Changelog</a> and the <a href="https://github.com/CodeWriter09/Novior-Quam-Nova/wiki/History">Project History</a> here.
+
 <br></br>
-Weitere Vorschläge und Ideen für diese Seite können per Email an CodeWriter09@gmail.com geschickt werden.
+
+Please send us ideas for this site at CodeWriter09@gmail.com
