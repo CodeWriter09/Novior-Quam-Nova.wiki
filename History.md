@@ -10,10 +10,12 @@
 - Entwicklung Version v3.0.0-release
 
 ### September
+- Serverkomminukation funktioniert
 - Entwicklung Serverkommunikation
 
 ### August
 - Webserver geht in Betrieb
+- Softwareoptimierungen
 
 ### Juli
 - Entwicklung Webserver
@@ -23,6 +25,7 @@
 
 ### Mai
 - Versuche bezüglich eines Webservers
+- Arbeit an neuen Versionen
 - Wiederaufbahme der Arbeit
 
 ### April
