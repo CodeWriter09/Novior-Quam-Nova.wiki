@@ -30,23 +30,25 @@
 
 ### Beta v2.7.
 [Beta Release v2.7.3]
-- Ein Fehlerscreen wurde hinzugefügt
+- ein Fehlerscreen wurde hinzugefügt
 
 [Beta Release v2.7.2]
 - Behebung kleinerer Fehler
 
 [Beta Release v2.7.1]
 - komplettes Update
+- reformatierung des Codes
 
 ### Beta v2.6.
 [Beta Release v2.6.9]
 - Suchvorschläge Ein/Aus verbessert
 
 [Beta Release v2.6.8]
-- Behebung einiger Vokabelfehler und Codeotimierungen
+- Behebung einiger Vokabelfehler
+- Codeotimierungen
 
 [Beta Release v2.6.7]
-- Ein Logo wurde hinzugefügt
+- ein Logo wurde hinzugefügt
 
 [Beta Release v2.6.6]
 - Behebung von Bug bei den Suchvorschlägen
@@ -61,7 +63,7 @@
 - Suchvorschläge ein-/ausschaltbar
 
 [Beta Release v2.6.2]
-- Kleinere Designänderungen
+- kleinere Designänderungen
 
 [Beta Release v2.6.1]
-- Voll überarbeitete Beta Version
+- voll überarbeitete Beta Version
