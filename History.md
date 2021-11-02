@@ -2,7 +2,7 @@
 ## 2021
 
 ### November
-- coming up
+- neue Version mit effizienterer Suche
 
 ### Oktober
 - Release v3.0.0-release als erster regulärer Release
