@@ -4,11 +4,16 @@
 ## Releases
 
 ### Release v3.0.
+[Beta Release v3.0.2]
+- effizienteres Suchen
+- Style
+
 [Beta Release v3.0.1]
 - kleinere Bugfixes
 
 [Beta Release v3.0.0]
 - Automatisches abrufen von Vokabeln von eiem Webserver wurde hinzugefügt
+- eigene Formatierung für Suchvorschläge
 
 ## Beta - Phase
 
@@ -60,4 +65,3 @@
 
 [Beta Release v2.6.1]
 - Voll überarbeitete Beta Version
-
