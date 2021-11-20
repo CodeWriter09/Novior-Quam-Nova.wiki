@@ -2,6 +2,7 @@
 ## 2021
 
 ### November
+- automatische Benachrichtigung falls neue Version verfügbar
 - neue Version mit effizienterer Suche
 
 ### Oktober
@@ -27,7 +28,7 @@
 ### Mai
 - Versuche bezüglich eines Webservers
 - Arbeit an neuen Versionen
-- Wiederaufbahme der Arbeit
+- Wiederaufnahme der Arbeit
 
 ### April
 - Projektstillstand
