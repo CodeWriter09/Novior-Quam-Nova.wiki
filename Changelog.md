@@ -4,6 +4,14 @@
 ## Releases
 
 ### Release v3.0.
+[Beta Release v3.0.4]
+- User experience
+- Bugfixes
+
+[Beta Release v3.0.3]
+- Hinweis für neue Version
+- Grammatikfelher behoben
+
 [Beta Release v3.0.2]
 - effizienteres Suchen
 - Style
