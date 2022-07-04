@@ -1,5 +1,32 @@
 # History of this Project
+
+## 2022
+### Juli
+- Release v3.0.0-release hat nun verschiedene Vokabelsätze die separat nutzbar sind
+
+### Juni
+- Erweiterung der Vokabelliste
+- Optimisation des Codes
+
+### Mai
+- Tests für Separate Vokabelverzeichnisse
+
+### April
+- Restrukturierung der Arbeitsverzeichnisse
+
+### März
+- /
+
+### Februar
+- /
+
+### Januar
+- Hintergrundarbeiten
+
+
 ## 2021
+### Dezember
+- Tests für weitere optimierungne im Hintergrund
 
 ### November
 - automatische Benachrichtigung falls neue Version verfügbar
