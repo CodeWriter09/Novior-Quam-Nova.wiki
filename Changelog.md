@@ -3,75 +3,80 @@
 
 ## Releases
 
+### Release v3.1.
+[Beta Release v3.1.0]
+- use of different sets of vocabulary can now be toggeled on/off in a dedicated submenu
+- code performance improved
+- improved search algorythm
+
 ### Release v3.0.
 [Beta Release v3.0.4]
-- User experience
-- Bugfixes
+- user experience improvements
+- bugfixes
 
 [Beta Release v3.0.3]
-- Hinweis für neue Version
-- Grammatikfelher behoben
+- autodetect if a newer version is available
+- vocabulary updated
 
 [Beta Release v3.0.2]
-- effizienteres Suchen
-- Style
+- more efficient search function
+- style
 
 [Beta Release v3.0.1]
-- kleinere Bugfixes
+- small bugfixes
 
 [Beta Release v3.0.0]
-- Automatisches abrufen von Vokabeln von eiem Webserver wurde hinzugefügt
-- eigene Formatierung für Suchvorschläge
-
+- automatic vocabulary recall by webserver added
+- custom formatting for search suggestions
 ## Beta - Phase
 
 ### Beta v2.9.
 [Beta Release v2.9.1]
-- Optimierungen
+- performance optimizations
 
 [Beta Release v2.9.0]
-- ein neues Menü für Impressum und Einstellungen wurde hinzugefügt
+- new menu added
 
 ### Beta v2.8.
 [Beta Release v2.8.1]
-- die Suchzeile wird nach dem Suchvorgang automatisch geleert
+- search bar auto clears after entering a serch
 
 ### Beta v2.7.
 [Beta Release v2.7.3]
-- ein Fehlerscreen wurde hinzugefügt
+- added error screen
 
 [Beta Release v2.7.2]
-- Behebung kleinerer Fehler
+- small bugfixes
 
 [Beta Release v2.7.1]
-- komplettes Update
-- reformatierung des Codes
+- complete update
+- restructured code
 
 ### Beta v2.6.
 [Beta Release v2.6.9]
-- Suchvorschläge Ein/Aus verbessert
+- search suggestions on/off improved
 
 [Beta Release v2.6.8]
-- Behebung einiger Vokabelfehler
-- Codeotimierungen
+- fixed small vocabualary mistakes
+- optimized code
 
 [Beta Release v2.6.7]
-- ein Logo wurde hinzugefügt
+- added logo
 
 [Beta Release v2.6.6]
-- Behebung von Bug bei den Suchvorschlägen
+- fuxed bug with the search suggestions
 
 [Beta Release v2.6.5]
-- Optimierungen im Code
+- optimized code performance
 
 [Beta Release v2.6.4]
-- Änderung der Kontaktdaten
+- changed contact information
 
 [Beta Release v2.6.3]
-- Suchvorschläge ein-/ausschaltbar
+- search suggestions now have a on/off switch
 
 [Beta Release v2.6.2]
-- kleinere Designänderungen
+- small design changes
 
 [Beta Release v2.6.1]
-- voll überarbeitete Beta Version
+- completely redone beta version
